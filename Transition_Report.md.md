@@ -3,6 +3,8 @@
 TransitionHunter is built to report statistics on novel classifications of types or subtypes (to catch transitions between either) of sufficient "match quality" (a SNID-SAGE goodness of fit metric to the best-fitting template). Reporting the first instance, they appear chronologically, as well as their frequency and persistence.
 
 ### Confidence Metrics
+Transition reports are printed directly to the terminal and saved in transition.log.
+
 Transitions are reported if the data passes quality cuts, balancing the following metrics:
 
 1. Consecutive Identifications: How persistent is the classification, is it long enough to be physical?
