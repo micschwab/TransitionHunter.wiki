@@ -10,4 +10,4 @@ The results of this analysis are stored by TransitionHunter in a snid_results/ f
 |---|---|
 | `.output`, `.fluxed`, `.flattened`,  |`batch_analysis_report.txt` and `batch_results.csv` |
 
-Additional Plots are generated such as `{name}_flux_spectrum.png`, `{name}_flattened_spectrum.png`, `{name}_3d_gmm_clustering.png`, `{name}_redshift_age.png`, and `{name}_cluster_subtypes.png`.
+By our specifications, additional plots are generated per spectrum such as `{name}_flux_spectrum.png`, `{name}_flattened_spectrum.png`, `{name}_3d_gmm_clustering.png`, `{name}_redshift_age.png`, and `{name}_cluster_subtypes.png`.
