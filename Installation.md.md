@@ -1,6 +1,5 @@
-# Installation
-
 ## Installation
+
 #### Virtual Environment (Recommended)
 Create a virtual environment 
 ```
@@ -12,12 +11,14 @@ conda activate transitionHunter
 pip install -r requirements.txt
 ```
 
-List of imports required:
+## Main Imports (Toolkits):
+- wiserep_api | https://github.com/temuller/wiserep_api
+- snid-sage | https://github.com/FiorenSt/SNID-SAGE/tree/main
+
+## Other required  imports:
 - astropy
 - matplotlib
 - numpy
 - pandas
 - specutils
 - tabulate
-- wiserep_api
-- snid-sage
