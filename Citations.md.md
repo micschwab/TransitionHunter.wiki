@@ -1,4 +1,5 @@
 ## SNID-SAGE
+```
 @ARTICLE{2026arXiv260328741S,
        author = {{Stoppa}, Fiorenzo and {Smartt}, Stephen J.},
         title = "{SNID-SAGE: A Modern Framework for Interactive Supernova Classification and Spectral Analysis}",
@@ -24,8 +25,9 @@ archivePrefix = {arXiv},
   year={In Prep, 2025},
   url={https://github.com/FiorenSt/SNID-SAGE}
 }
-
+```
 ## WISeREP API
+```
 @ARTICLE{wiserep,
        author = {{Yaron}, Ofer and {Gal-Yam}, Avishay},
         title = "{WISeREP{\textemdash}An Interactive Supernova Data Repository}",
@@ -54,3 +56,4 @@ archivePrefix = {arXiv},
   doi          = {10.5281/zenodo.7896352},
   url          = {https://doi.org/10.5281/zenodo.7896352}
 }
+```
